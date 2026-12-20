@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaCare Medical Center — Multi-Specialty Care, Book Online</title>
+<meta name="description" content="NovaCare Medical Center (fictional demo): 12 specialties, doctor directory, and online appointment booking.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="demo-bar" role="note">Demo website — NovaCare Medical Center, its doctors, fees and insurers are fictional. This site does not provide medical advice. In an emergency, contact your local emergency services.</div>
+
+<header class="site-header" id="top">
+  <a class="brand" href="#top" aria-label="NovaCare home">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 48 48" width="40" height="40"><defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d9488"/><stop offset="1" stop-color="#0369a1"/></linearGradient></defs><rect x="2" y="2" width="44" height="44" rx="12" fill="url(#bg1)"/><path d="M24 13v22M13 24h22" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>
+    </span>
+    <span class="brand-text">Nova<strong>Care</strong><small>Medical Center</small></span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+  <nav class="main-nav" id="mainNav">
+    <a href="#specialties">Specialties</a>
+    <a href="#doctors">Doctors</a>
+    <a href="#services">Services</a>
+    <a href="#insurance">Insurance</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a class="btn btn-primary btn-sm" href="#booking">Book appointment</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Multi-specialty care under one roof</p>
+        <h1>Expert care for every member of your family.</h1>
+        <p class="lead">From pediatrics to cardiology, NovaCare brings 12 specialties together in one modern center — search our doctors, compare fees, and book your visit online in under a minute.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#booking">Book an appointment</a>
+          <a class="btn btn-ghost" href="#doctors">Find a doctor</a>
+        </div>
+        <ul class="hero-points">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Same-week appointments</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>On-site lab &amp; imaging</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Most major insurers accepted</li>
+        </ul>
+      </div>
+      <div class="hero-card" aria-label="Opening hours and contact summary">
+        <h2>Opening hours</h2>
+        <dl class="hours">
+          <div><dt>Saturday – Thursday</dt><dd>8:00 AM – 10:00 PM</dd></div>
+          <div><dt>Friday</dt><dd>2:00 PM – 10:00 PM</dd></div>
+          <div><dt>Emergency desk</dt><dd>24 hours, every day</dd></div>
+        </dl>
+        <div class="hero-card-divider"></div>
+        <p class="hero-phone-label">Appointments &amp; enquiries</p>
+        <p class="hero-phone">+20 2 5550 1234</p>
+        <p class="hero-note">Fictional number shown for demonstration only.</p>
+        <a class="btn btn-primary btn-block" href="#booking">Reserve your slot</a>
+      </div>
+    </div>
+    <div class="stats" id="stats">
+      <div class="stat"><span class="stat-num" data-target="12">0</span><span class="stat-label">Specialties</span></div>
+      <div class="stat"><span class="stat-num" data-target="48">0</span><span class="stat-label">Doctors &amp; specialists</span></div>
+      <div class="stat"><span class="stat-num" data-target="95000" data-format="k">0</span><span class="stat-label">Patient visits</span></div>
+      <div class="stat"><span class="stat-num" data-target="18">0</span><span class="stat-label">Years serving the community</span></div>
+    </div>
+  </section>
+
+  <!-- SPECIALTIES -->
+  <section class="section" id="specialties">
+    <div class="section-head">
+      <p class="eyebrow">Our specialties</p>
+      <h2>Twelve departments, one care team</h2>
+      <p>Select a specialty to instantly filter the doctor directory below.</p>
+    </div>
+    <div class="specialty-grid" id="specialtyGrid"><!-- rendered by JS --></div>
+  </section>
+
+  <!-- DOCTORS -->
+  <section class="section section-alt" id="doctors">
+    <div class="section-head">
+      <p class="eyebrow">Doctor directory</p>
+      <h2>Find the right doctor</h2>
+      <p>Search by name, filter by specialty, and sort by rating or consultation fee. All profiles below are fictional.</p>
+    </div>
+    <div class="doctor-controls">
+      <label class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" id="doctorSearch" placeholder="Search by doctor name…" aria-label="Search doctors by name">
+      </label>
+      <label class="sort-box">Sort by
+        <select id="doctorSort" aria-label="Sort doctors">
+          <option value="rating">Highest rated</option>
+          <option value="fee-low">Fee: low to high</option>
+          <option value="fee-high">Fee: high to low</option>
+          <option value="experience">Most experienced</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+    </div>
+    <div class="chip-row" id="specialtyChips" role="group" aria-label="Filter by specialty"><!-- rendered by JS --></div>
+    <p class="result-count" id="doctorCount" aria-live="polite"></p>
+    <div class="doctor-grid" id="doctorGrid"><!-- rendered by JS --></div>
+    <p class="empty-state" id="doctorEmpty" hidden>No doctors match your search. Try a different name or specialty.</p>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section" id="booking">
+    <div class="section-head">
+      <p class="eyebrow">Online booking</p>
+      <h2>Book your appointment</h2>
+      <p>Choose a specialty, doctor, date and time. Your booking is saved on this device only — nothing is sent anywhere.</p>
+    </div>
+    <div class="booking-layout">
+      <form class="booking-form card" id="bookingForm" novalidate>
+        <div class="form-row">
+          <label>Full name *
+            <input type="text" id="patientName" autocomplete="name" placeholder="e.g. Sara Ahmed" required>
+          </label>
+          <label>Phone number *
+            <input type="tel" id="patientPhone" autocomplete="tel" placeholder="e.g. +20 100 123 4567" required>
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Specialty *
+            <select id="bookingSpecialty" required></select>
+          </label>
+          <label>Doctor *
+            <select id="bookingDoctor" required></select>
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Preferred date *
+            <input type="date" id="bookingDate" required>
+          </label>
+          <div class="fee-note" id="feeNote" aria-live="polite"></div>
+        </div>
+        <fieldset class="slots-field">
+          <legend>Available times *</legend>
+          <div class="slot-grid" id="slotGrid"></div>
+          <p class="slot-hint" id="slotHint">Select a doctor and date to see available times.</p>
+        </fieldset>
+        <label>Reason for visit <span class="optional">(optional)</span>
+          <textarea id="bookingReason" rows="3" placeholder="Briefly describe what you would like to discuss (demo only — do not enter real medical details)"></textarea>
+        </label>
+        <p class="form-error" id="formError" role="alert" hidden></p>
+        <button type="submit" class="btn btn-primary btn-block">Confirm booking</button>
+        <p class="form-note">Demo form: your details stay in your browser's local storage and are never transmitted.</p>
+      </form>
+
+      <aside class="booking-side">
+        <div class="card confirmation" id="confirmation" hidden>
+          <span class="confirm-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Appointment confirmed</h3>
+          <p class="confirm-ref">Booking reference: <strong id="confirmRef"></strong></p>
+          <dl class="confirm-details" id="confirmDetails"></dl>
+          <p class="confirm-note">Please arrive 10 minutes early and bring your insurance card and ID. (Fictional demo confirmation.)</p>
+          <button class="btn btn-ghost btn-sm" id="confirmDismiss" type="button">Done</button>
+        </div>
+        <div class="card my-appointments">
+          <h3>My appointments</h3>
+          <p class="muted" id="myApptEmpty">You have no appointments saved on this device yet.</p>
+          <ul class="appt-list" id="apptList"></ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section section-alt" id="services">
+    <div class="section-head">
+      <p class="eyebrow">Services &amp; facilities</p>
+      <h2>Everything you need, on site</h2>
+    </div>
+    <div class="service-grid">
+      <article class="service-card"><span class="service-icon"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 15h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><h3>Laboratory</h3><p>Blood tests, cultures and routine panels with same-day results for most checks, reported through the patient desk.</p></article>
+      <article class="service-card"><span class="service-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 15l5-4 4 3 3-2 6 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="8.5" cy="9" r="1.4" fill="currentColor"/></svg></span><h3>Imaging &amp; X-ray</h3><p>Digital X-ray, ultrasound and ECG performed in-house so your doctor can review results during the same visit.</p></article>
+      <article class="service-card"><span class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0112 6.5 5.4 5.4 0 0121.3 12C19 16.4 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 12h4l2-3 3 6 2-3h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Health screening</h3><p>Annual check-up packages for individuals and employers, covering heart, metabolic and vision screening.</p></article>
+      <article class="service-card"><span class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8c2 2 4 3 7 3s5-1 7-3M5 16c2-2 4-3 7-3s5 1 7 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><h3>Physiotherapy gym</h3><p>A dedicated rehabilitation area with supervised exercise programs for sports injuries and post-surgery recovery.</p></article>
+      <article class="service-card"><span class="service-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><h3>In-house pharmacy</h3><p>Prescriptions filled before you leave, with pharmacists available to explain dosage and interactions.</p></article>
+      <article class="service-card"><span class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><h3>Family medicine</h3><p>A named family doctor who knows your history and coordinates referrals across all NovaCare departments.</p></article>
+    </div>
+  </section>
+
+  <!-- INSURANCE -->
+  <section class="section" id="insurance">
+    <div class="section-head">
+      <p class="eyebrow">Insurance</p>
+      <h2>We work with leading insurers</h2>
+      <p>Direct billing is available with the fictional partners below. Always confirm your coverage with your insurer before your visit.</p>
+    </div>
+    <div class="insurer-grid">
+      <div class="insurer"><span class="insurer-mark mark-a">MS</span><div><strong>MediShield Assurance</strong><small>Direct billing · all departments</small></div></div>
+      <div class="insurer"><span class="insurer-mark mark-b">NH</span><div><strong>Nile Health Plan</strong><small>Direct billing · outpatient &amp; lab</small></div></div>
+      <div class="insurer"><span class="insurer-mark mark-c">GC</span><div><strong>GuardianCare Insurance</strong><small>Pre-approval for imaging</small></div></div>
+      <div class="insurer"><span class="insurer-mark mark-d">AW</span><div><strong>Atlas Wellness Cover</strong><small>Direct billing · dental included</small></div></div>
+      <div class="insurer"><span class="insurer-mark mark-e">PC</span><div><strong>PalmCare Medical</strong><small>Corporate plans welcome</small></div></div>
+      <div class="insurer"><span class="insurer-mark mark-f">SH</span><div><strong>Sahara Health Union</strong><small>Direct billing · physiotherapy</small></div></div>
+    </div>
+    <p class="muted center">No insurance? Consultation fees are listed transparently on every doctor profile, and card or cash payment is accepted at reception.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="section-head">
+      <p class="eyebrow">Frequently asked questions</p>
+      <h2>Good to know before you visit</h2>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">How do I book an appointment?<span class="faq-chevron" aria-hidden="true"></span></button><div class="faq-a"><p>Use the booking form above: pick a specialty, choose a doctor, then select a date and an available time slot. You will see a confirmation with a booking reference immediately. In this demo, the booking is stored only in your browser.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Can I cancel or reschedule?<span class="faq-chevron" aria-hidden="true"></span></button><div class="faq-a"><p>Yes. Your saved appointments appear under "My appointments" next to the booking form, where each one can be cancelled. To reschedule, cancel the existing slot and book a new time.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">What should I bring to my first visit?<span class="faq-chevron" aria-hidden="true"></span></button><div class="faq-a"><p>Bring a photo ID, your insurance card if you have one, and a list of any medication you currently take. Arriving 10 minutes early gives reception time to complete your file.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you accept walk-in patients?<span class="faq-chevron" aria-hidden="true"></span></button><div class="faq-a"><p>Walk-ins are seen subject to availability, but booked patients are prioritised. The emergency desk operates 24 hours for urgent cases.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Are lab tests done on site?<span class="faq-chevron" aria-hidden="true"></span></button><div class="faq-a"><p>Yes, our laboratory and imaging unit are inside the center, so most tests ordered during your consultation can be completed the same day.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Is this a real medical center?<span class="faq-chevron" aria-hidden="true"></span></button><div class="faq-a"><p>No. NovaCare Medical Center is a fictional brand created for a front-end demonstration. The doctors, fees, insurers and phone number are invented, and nothing on this page is medical advice.</p></div></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="contact-grid">
+      <div>
+        <p class="eyebrow">Contact &amp; location</p>
+        <h2>Visit NovaCare</h2>
+        <p class="lead-sm">You will find us in the heart of the city, with step-free access, on-site parking and a dedicated patient entrance.</p>
+        <ul class="contact-list">
+          <li><strong>Address</strong><span>14 Wellness Avenue, Medical District (fictional)</span></li>
+          <li><strong>Phone</strong><span>+20 2 5550 1234 (fictional)</span></li>
+          <li><strong>Email</strong><span>appointments@novacare-demo.example</span></li>
+          <li><strong>Hours</strong><span>Sat–Thu 8:00 AM – 10:00 PM · Fri 2:00 – 10:00 PM · Emergency desk 24/7</span></li>
+        </ul>
+      </div>
+      <div class="map-placeholder" aria-label="Illustrated map placeholder">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Stylised map showing NovaCare location">
+          <rect width="400" height="300" fill="#e0f2f1"/>
+          <path d="M0 210 C90 190 150 240 240 215 S360 180 400 195 L400 300 L0 300 Z" fill="#bfe3ea"/>
+          <path d="M0 70 H400 M0 150 H400 M90 0 V300 M210 0 V300 M320 0 V300" stroke="#ffffff" stroke-width="14"/>
+          <path d="M0 70 H400 M0 150 H400 M90 0 V300 M210 0 V300 M320 0 V300" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="8 7"/>
+          <circle cx="210" cy="110" r="34" fill="#0d9488" opacity="0.18"/>
+          <path d="M210 78c-16 0-28 12-28 27 0 20 28 45 28 45s28-25 28-45c0-15-12-27-28-27z" fill="#0f766e"/>
+          <circle cx="210" cy="106" r="11" fill="#fff"/><path d="M210 99v14M203 106h14" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+          <text x="210" y="172" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#134e4a">NovaCare Medical Center</text>
+          <text x="210" y="192" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">14 Wellness Avenue (fictional)</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <p class="footer-brand">Nova<strong>Care</strong> Medical Center</p>
+      <p class="footer-note">A fictional multi-specialty medical center website built as a front-end demo. No real patients, doctors or medical advice.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#specialties">Specialties</a><a href="#doctors">Doctors</a><a href="#booking">Book appointment</a><a href="#services">Services</a><a href="#faq">FAQ</a>
+    </nav>
+  </div>
+  <p class="footer-legal">Demo disclaimer: all names, fees, insurers and contact details on this page are invented for demonstration purposes. Do not use this site for real medical decisions.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
